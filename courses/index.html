@@ -45,22 +45,60 @@ html{scroll-padding-top:120px}
 .lesson h3 span{color:#886b29}.latte-for ul{padding-left:1.2em;line-height:2.1}.latte-for li::marker{color:#ebcf90}
 .latte-close{max-width:42em;margin:clamp(42px,6vw,80px) auto 0;text-align:center;text-wrap:balance}.latte-close p{margin:22px auto;line-height:2}
 @media(max-width:600px){.latte-close p{text-align:left;text-wrap:pretty}.lesson h3{font-size:clamp(18px,5vw,20px)}}
+
+/* Latte workshop */
+body{--paper:#faf8f2;--ink:#223843;--gold:#906b32;background:var(--paper)}
+.top{background:#faf8f2ed;backdrop-filter:blur(18px);border-bottom:1px solid #b08d513d}
+.hero.wrap{position:relative;isolation:isolate;display:grid;grid-template-columns:52% 48%;padding:clamp(42px,5vw,76px) 0;gap:0;margin:32px auto 70px}
+.hero .hero-photo{position:absolute;inset:0 0 0 40%;z-index:-1;border-radius:48% 4px 4px 4px;box-shadow:0 24px 48px -28px #62472877}
+.hero .hero-photo img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:center 60%;border-radius:inherit}
+.hero-photo:after{content:"";position:absolute;inset:12px;border:1px solid #f0d499aa;border-radius:inherit;pointer-events:none}
+.hero>div:first-child{padding:clamp(26px,3.2vw,50px);background:linear-gradient(115deg,#fffdf8f7,#f8f1e2de);backdrop-filter:blur(23px);-webkit-backdrop-filter:blur(23px);border:1px solid #fff;border-left:3px solid #bc9859;box-shadow:0 14px 44px #51412812;border-radius:2px}
+.hero h1 .brand-name{display:flex;align-items:center;gap:12px;color:#876328;font-size:17px;margin-bottom:16px}
+.hero h1 .brand-name:after,.latte-close:before{content:"";display:block;height:1px;width:74px;background:linear-gradient(90deg,#ae8541,#dfc28b)}
+.hero h1{font-size:clamp(30px,3.85vw,52px);line-height:1.35}
+.hero .intro{font-size:16px;line-height:1.95;color:#35464b}
+.hero .button{padding:12px 19px;border-radius:4px}.hero .button.primary,.latte-close .primary{background:#223843;color:#fff3d4;border:1px solid #b89b60}
+.hero .button.primary:hover,.latte-close .primary:hover{background:#755422}
+#latte .section-head{align-items:center}#latte .section-head:after{content:"";height:1px;background:#c8ac72;flex:1}
+.practice{display:grid;grid-template-columns:40% 1fr;gap:6%;align-items:stretch;margin-bottom:64px}
+.practice>img{width:100%;height:100%;max-height:720px;min-height:0;object-fit:cover;object-position:54% 36%;border-radius:4px 4px 120px 4px}
+.practice .lesson{display:block;align-self:center}.practice article{padding:22px 0}.practice article:first-child{border:0}
+.lesson h3 span{font:italic 1.2em Georgia,serif;color:#986e2f}
+.latte-for{position:relative;isolation:isolate;overflow:hidden;background:#223843;padding:0;gap:0;grid-template-columns:42% 58%;border-radius:4px}
+.latte-for img{position:absolute;inset:0 auto 0 0;width:47%;height:100%;object-fit:cover;object-position:center 43%;z-index:-1}
+.latte-for>div{grid-column:2;padding:clamp(30px,4vw,66px);background:#203844eb;backdrop-filter:blur(18px);border-left:1px solid #d5b575}
+.latte-for h2{color:#efd29a;margin-bottom:18px}.latte-close:before{margin:0 auto 28px}
+#moments .gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 20px}
+#moments figure img{display:block;aspect-ratio:1;height:auto;filter:none;border-radius:3px}
+.gallery figcaption{display:flex;align-items:center;gap:10px}.gallery figcaption:before{content:"";width:24px;height:1px;background:#b38a4d}
+@media(max-width:850px){
+.hero.wrap{display:flex;flex-direction:column-reverse;margin:18px auto 42px;padding:0}
+.hero .hero-photo{position:relative;inset:auto;flex:none;width:100%;aspect-ratio:1.22;border-radius:80px 4px 4px 4px}
+.hero>div:first-child{width:94%;margin:-36px auto 0;padding:clamp(18px,4vw,32px)}
+.hero h1{font-size:clamp(24px,6.7vw,42px)}.hero .intro{max-width:none}
+.practice{grid-template-columns:1fr;gap:12px;margin-bottom:32px}.practice>img{height:auto;aspect-ratio:1.45;border-radius:4px 4px 60px 4px}
+.latte-for{display:block}.latte-for img{display:block;position:static;width:100%;height:auto;aspect-ratio:1.45}
+.latte-for>div{border-left:0;border-top:2px solid #cfaf71;padding:26px}
+#moments .gallery{grid-template-columns:1fr 1fr;gap:22px 12px}
+}
+@media(max-width:600px){#latte .section-head:after{display:none}.hero .button{width:100%}.hero h1 .brand-name{font-size:15px}.practice .lesson h3{font-size:18px}}
 </style><link rel="canonical" href="https://ttcrcoffee.com/courses/"></head><body>
 <header class="wrap top"><a href="https://ttcrcoffee.com/" aria-label="同齊官網"><img class="logo" src="https://ttcrcoffee.com/logo.png" alt="同齊咖吡 TANG TSE COFFEE ROASTERY"></a><nav class="nav" aria-label="主要導覽"><a href="#latte">拉花課程</a><a href="#courses">課程探索</a><a href="#moments">過往活動</a><a href="https://line.me/R/oaMessage/%40828kffwi/?%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%90%8C%E9%BD%8A%E5%92%96%E5%90%A1%E6%9C%80%E6%96%B0%E6%B4%BB%E5%8B%95%E7%9A%84%E6%97%A5%E6%9C%9F%E3%80%81%E9%96%80%E5%B8%82%E8%88%87%E5%A0%B1%E5%90%8D%E6%96%B9%E5%BC%8F%EF%BC%8C%E8%AC%9D%E8%AC%9D%EF%BC%81">詢問最新活動</a><a class="official" href="https://ttcrcoffee.com/">同齊官網 ↗</a></nav></header>
 <main><section class="wrap hero"><div><h1><span class="brand-name">同齊咖吡｜</span>咖啡拉花體驗課程</h1>
 <p class="intro">每天喝著咖啡的你，是否也曾好奇，咖啡師是如何在一杯拿鐵上，畫出漂亮的圖案呢？</p><p class="intro">從濃縮咖啡的萃取、奶泡的打發，到最後的拉花成形，透過咖啡師的示範與實際操作，帶你走進咖啡的世界。即使沒有任何基礎，也能享受親手製作咖啡的樂趣。</p>
 <div class="actions"><a class="button primary" href="https://line.me/R/oaMessage/%40828kffwi/?%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%92%96%E5%95%A1%E6%8B%89%E8%8A%B1%E9%AB%94%E9%A9%97%E8%AA%B2%E7%A8%8B%E7%9A%84%E6%9C%80%E6%96%B0%E5%A0%B4%E6%AC%A1%E3%80%81%E9%96%80%E5%B8%82%E3%80%81%E8%B2%BB%E7%94%A8%E5%8F%8A%E5%A0%B1%E5%90%8D%E6%96%B9%E5%BC%8F%EF%BC%8C%E8%AC%9D%E8%AC%9D%EF%BC%81">LINE 詢問拉花課程 ↗</a><a class="button" href="#latte">看課程內容 ↓</a></div>
 </div>
-<div class="hero-photo"><img src="/courses/assets/latte-trio.webp" width="869" height="907" fetchpriority="high" alt="三杯拿鐵上的層疊葉形拉花"></div></section>
+<div class="hero-photo"><img src="/courses/assets/latte-tulip.webp" width="1536" height="2048" fetchpriority="high" alt="深藍色咖啡杯中的層疊心形拉花"></div></section>
 <section class="wrap section" id="latte"><span id="details"></span>
 <div class="section-head"><h2>課程內容</h2></div>
-<div class="lesson"><article><div><h3><span>01｜</span>義式咖啡基礎認識</h3><p>認識義式咖啡機與相關器具，了解研磨、填壓及濃縮咖啡萃取的基本原理，探索影響咖啡風味的關鍵。</p></div></article>
+<div class="practice"><img loading="lazy" src="/courses/assets/latte-pour.webp" alt="手持奶缸練習牛奶注入角度"><div class="lesson"><article><div><h3><span>01｜</span>義式咖啡基礎認識</h3><p>認識義式咖啡機與相關器具，了解研磨、填壓及濃縮咖啡萃取的基本原理，探索影響咖啡風味的關鍵。</p></div></article>
 <article><div><h3><span>02｜</span>奶泡打發與融合技巧</h3><p>學習蒸氣棒的操作方式、進氣角度與溫度控制，掌握細緻綿密的奶泡質地，以及牛奶與咖啡的融合技巧。</p></div></article>
 <article><div><h3><span>03｜</span>咖啡拉花實作體驗</h3><p>從握杯姿勢、奶缸操作，到注入的高度、速度與角度，循序漸進練習基礎愛心拉花，感受圖案逐漸成形的過程。</p></div></article>
 <article><div><h3><span>04｜</span>拉花技巧調整與交流</h3><p>針對奶泡過厚、圖案不對稱、線條不明顯等常見問題，了解原因並調整操作方式，提升拉花的穩定度。</p></div></article></div>
-<aside class="latte-for"><h2>適合這樣的你</h2><ul><li>喜歡咖啡，想深入了解咖啡製作的初學者。</li><li>想培養生活興趣，體驗一日咖啡師的樂趣。</li><li>想與朋友、伴侶一起創造特別的回憶。</li><li>對咖啡產業有興趣，想從基礎開始探索的人。</li></ul></aside>
+</div><aside class="latte-for"><img loading="lazy" src="/courses/assets/latte-classroom.webp" alt="同齊咖吡課堂現場，講師與學員討論義式咖啡風味"><div><h2>適合這樣的你</h2><ul><li>喜歡咖啡，想深入了解咖啡製作的初學者。</li><li>想培養生活興趣，體驗一日咖啡師的樂趣。</li><li>想與朋友、伴侶一起創造特別的回憶。</li><li>對咖啡產業有興趣，想從基礎開始探索的人。</li></ul></div></aside>
 <div class="latte-close"><h2>一杯咖啡，千種連結。</h2><p>在同齊，我們希望透過咖啡，讓人與人之間有更多交流的機會。走進熟悉的咖啡廳，換個位置，站上吧台，親手為自己做一杯有溫度的拿鐵。</p><p><strong>課程不定期開放，最新場次、費用及開課門市，歡迎透過官方 LINE 洽詢。</strong></p><a class="button primary" href="https://line.me/R/oaMessage/%40828kffwi/?%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%92%96%E5%95%A1%E6%8B%89%E8%8A%B1%E9%AB%94%E9%A9%97%E8%AA%B2%E7%A8%8B%E7%9A%84%E6%9C%80%E6%96%B0%E5%A0%B4%E6%AC%A1%E3%80%81%E9%96%80%E5%B8%82%E3%80%81%E8%B2%BB%E7%94%A8%E5%8F%8A%E5%A0%B1%E5%90%8D%E6%96%B9%E5%BC%8F%EF%BC%8C%E8%AC%9D%E8%AC%9D%EF%BC%81">LINE 詢問拉花課程 ↗</a></div></section>
-<section class="wrap section" id="moments"><span id="schedule"></span><div class="section-head"><div><div class="eyebrow">過往活動</div><h2>吧台花絮</h2></div></div><div class="gallery"><figure><img src="/courses/assets/store-4672.webp" alt="同齊門市吧台實景" loading="lazy"><figcaption>門市日常</figcaption></figure><figure><img src="/courses/assets/teaching.webp" alt="拉花教學示範" loading="lazy"><figcaption>吧台操作</figcaption></figure><figure><img src="/courses/assets/store-4679.webp" alt="同齊咖啡師與磨豆機" loading="lazy"><figcaption>咖啡製作</figcaption></figure><figure><img src="/courses/assets/latte-new.webp" alt="咖啡拉花體驗示意" loading="lazy"><figcaption>拉花練習</figcaption></figure></div></section>
+<section class="wrap section" id="moments"><span id="schedule"></span><div class="section-head"><div><div class="eyebrow">過往活動</div><h2>吧台花絮</h2></div></div><div class="gallery"><figure><img src="/courses/assets/store-4672.webp" alt="同齊門市吧台實景" loading="lazy"><figcaption>門市日常</figcaption></figure><figure><img src="/courses/assets/teaching.webp" alt="拉花教學示範" loading="lazy"><figcaption>吧台操作</figcaption></figure><figure><img src="/courses/assets/store-4679.webp" alt="同齊咖啡師與磨豆機" loading="lazy"><figcaption>咖啡製作</figcaption></figure><figure><img loading="lazy" src="/courses/assets/latte-matcha.webp" alt="抹茶拉花"><figcaption>抹茶拉花</figcaption></figure><figure><img loading="lazy" src="/courses/assets/latte-leaf.webp" alt="葉形拉花"><figcaption>葉形拉花</figcaption></figure><figure><img loading="lazy" src="/courses/assets/latte-trio.webp" alt="拉花作品"><figcaption>拉花作品</figcaption></figure></div></section>
 <section class="wrap section" id="courses"><div class="section-head"><div><div class="eyebrow">FIND YOUR INTEREST</div><h2>探索更多主題課程</h2></div><p>不用急著成為專家。從有興趣的主題出發，為自己安排一段動手做、慢慢聊的時光。</p></div><div class="categories"><article class="category"><span class="num">01</span><h3>咖啡體驗</h3><p><span class="category-topic">拉花</span><span class="category-topic">手沖</span><span class="category-topic">咖啡品鑑</span><span class="category-topic">調酒</span><span class="category-topic">小小咖啡師</span></p><small>COFFEE EXPERIENCE</small></article><article class="category"><span class="num">02</span><h3>花藝療癒</h3><p><span class="category-topic">花藝</span><span class="category-topic">植栽</span><span class="category-topic">水晶</span><span class="category-topic">香氛</span><span class="category-topic">塔羅命理</span></p><small>A MOMENT FOR YOURSELF</small></article><article class="category"><span class="num">03</span><h3>手作創意</h3><p><span class="category-topic">編織</span><span class="category-topic">紙黏土</span><span class="category-topic">藤編</span><span class="category-topic">金工皮革</span><span class="category-topic">親子手作</span></p><small>CREATE WITH YOUR HANDS</small></article><article class="category"><span class="num">04</span><h3>交流成長</h3><p><span class="category-topic">語言桌遊</span><span class="category-topic">彩妝形象</span><span class="category-topic">理財</span><span class="category-topic">老闆開講</span><span class="category-topic">攝影AI</span></p><small>MEET & CONNECT</small></article></div></section>
 <section class="wrap section faq" id="faq"><div class="eyebrow">GOOD TO KNOW</div><h2>你可能還想知道</h2><details><summary>如何詢問最新活動？</summary><p>點選「詢問最新活動」開啟同齊官方 LINE，送出訊息即可。也可以告訴我們感興趣的主題、方便的門市和參加人數。</p></details><details><summary>第一次參加或想帶孩子一起來，可以嗎？</summary><p>歡迎告訴我們你的經驗或孩子的年齡，我們會協助確認適合的場次與陪同方式。</p></details><details><summary>活動費用包含哪些項目？</summary><p>材料、飲品和費用依各場活動而定，歡迎透過官方 LINE 詢問。</p></details></section><section class="end" id="signup"><div class="wrap"><div><div class="eyebrow">MORE THAN A CUP OF COFFEE</div><h2>你的下一個喜歡，在同齊。</h2><p>加入同齊官方 LINE，詢問最新場次與報名方式。</p></div><a class="button" href="https://line.me/R/oaMessage/%40828kffwi/?%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%A9%A2%E5%95%8F%E5%90%8C%E9%BD%8A%E5%92%96%E5%90%A1%E6%9C%80%E6%96%B0%E6%B4%BB%E5%8B%95%E7%9A%84%E6%97%A5%E6%9C%9F%E3%80%81%E9%96%80%E5%B8%82%E8%88%87%E5%A0%B1%E5%90%8D%E6%96%B9%E5%BC%8F%EF%BC%8C%E8%AC%9D%E8%AC%9D%EF%BC%81">詢問最新活動</a></div></section></main><footer><div class="wrap"><span>同齊咖吡 · TANG TSE COFFEE ROASTERY</span><a href="https://ttcrcoffee.com/" target="_blank" rel="noopener">前往同齊官網 ↗</a></div></footer>
 </body></html>
